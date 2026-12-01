@@ -1,0 +1,51 @@
+
+Student 1: Ahmed Mohamed Farouk
+Student 2: Abdelrahman Ahmed Ragab
+
+Q1:
+
+Write your answer here
+the number of word embeddings in word_embeddings_subset file
+
+
+Q2:
+
+Write Your answer here
+it is a one dimensional array with 300 elements representing the number of dimensions in an embedding vector 
+meaning a word is represented in a 300 dimensional vector space
+
+
+Predicted Country:
+Tunis
+
+Predicted Similarity:
+0.5291997194290161
+
+Q3:
+
+Type Yes or No
+No
+
+
+Q4:
+
+Type Yes or No. and the reason for your answer.
+Yes it makes sense as the similarity is not high as we would expect from a correct answer which suggests egypt's embedding may not 
+be in the embedding dataset as this is the highest similarity it found to the vector we calculated
+
+
+Computed Accuracy:
+0.006867299535447385
+
+Q5:
+
+Type Yes or No
+Yes
+
+
+Q6:
+
+Type your answer here
+Words with similar meanings are close to each other in the space therefore having high similarity 
+as they occur in similar contexts and the distance between them is short
+
