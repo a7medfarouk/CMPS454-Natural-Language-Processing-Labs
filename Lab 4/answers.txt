@@ -16,26 +16,26 @@ meaning a word is represented in a 300 dimensional vector space
 
 
 Predicted Country:
-Tunis
+Egypt
 
 Predicted Similarity:
-0.5291997194290161
+0.7626820802688599
 
 Q3:
 
 Type Yes or No
-No
+YES
 
 
 Q4:
 
 Type Yes or No. and the reason for your answer.
-Yes it makes sense as the similarity is not high as we would expect from a correct answer which suggests egypt's embedding may not 
-be in the embedding dataset as this is the highest similarity it found to the vector we calculated
+Yes it makes sense as the similarity is high which is somehting we would expect between similar words that occur in similar contexts
+therefore their embedding vectors are close to each other
 
 
 Computed Accuracy:
-0.006867299535447385
+0.9192082407594425
 
 Q5:
 
